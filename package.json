@@ -44,7 +44,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.67.0",
+    "@cloudflare/vite-plugin": "^1.72.3",
     "@cloudflare/workers-types": "^5.20261104.1",
     "@rolldown/plugin-babel": "^0.2.3",
     "@tanstack/devtools-vite": "0.8.6",
@@ -58,7 +58,7 @@
     "prettier": "^3.8.1",
     "typescript": "^6.0.2",
     "vite": "^8.0.0",
-    "wrangler": "^4.157.0"
+    "wrangler": "^4.175.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
